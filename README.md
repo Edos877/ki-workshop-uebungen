@@ -20,7 +20,7 @@ cd ki-workshop-uebungen
 dotnet test            # erwartet: 18 Tests bestanden
 
 cd ts
-npm install
+npm ci                 # installiert genau die Versionen aus package-lock.json
 npm test               # erwartet: 11 Tests bestanden
 ```
 
