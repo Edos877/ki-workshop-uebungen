@@ -68,7 +68,7 @@ Nicht erlaubt: …
 - `akzeptanzkriterien` – stellt zuerst Rückfragen und schlägt dann Kriterien vor
 - `pr-beschreibung` – aus dem Command im Repo einen Skill mit Vorlage machen
 
-## Für Schnelle: Gegenprüfung einbauen
+## Früher fertig? Gegenprüfung einbauen
 
 Ergänzen Sie Ihren Skill um einen zweiten Schritt, zum Beispiel:
 

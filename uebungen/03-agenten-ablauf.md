@@ -1,11 +1,11 @@
 # Übung 3 · Eine Funktion mit Agenten umsetzen
 
-**Zeit:** 75 Minuten (45 umsetzen, 15 eigener Skill, 15 vorstellen)
+**Zeit:** 60 Minuten (35 umsetzen, 15 eigener Skill, 10 vorstellen)
 
 Sie setzen eine neue Funktion nach dem empfohlenen Agenten-Ablauf um: erst
 klären, dann bauen, dann unabhängig prüfen.
 
-Nach 45 Minuten wechseln alle zu Teil 2: [`03-eigener-skill.md`](03-eigener-skill.md).
+Nach 35 Minuten wechseln alle zu Teil 2: [`03-eigener-skill.md`](03-eigener-skill.md).
 Dort bauen Sie Ihren ersten Skill, auch wenn der Expressversand noch nicht fertig ist.
 
 ## Der Wunsch aus dem Fachbereich
@@ -16,7 +16,7 @@ Mehr steht absichtlich nicht da. Alles Weitere muss die KI erfragen.
 
 ## Ablauf
 
-Richtwert: Nach etwa 25 Minuten sind die Akzeptanzkriterien freigegeben.
+Richtwert: Nach etwa 15 Minuten sind die Akzeptanzkriterien freigegeben.
 
 1. **Rückfragen stellen lassen.** Geben Sie der KI nur den Wunsch oben und den
    Auftrag, zuerst alle offenen Fragen zu stellen. Noch kein Code.
@@ -59,12 +59,15 @@ Richtwert: Nach etwa 25 Minuten sind die Akzeptanzkriterien freigegeben.
 - **GitHub Copilot:** Agent-Modus, für Schritt 5 einen neuen Chat mit einem
   anderen Modell öffnen
 
-## Für Schnelle
+## Früher fertig?
 
-- **Plus:** Bauen Sie aus Ihrem Vorgehen einen Skill `akzeptanzkriterien`,
-  der zuerst Rückfragen stellt und dann Kriterien vorschlägt.
-- **Profi:** Lassen Sie zwei verschiedene Modelle unabhängig prüfen und
-  vergleichen Sie die Ergebnisse. Was findet nur eines von beiden?
+- **Stufe 2 · Zweiter Prüfer:** Lassen Sie zwei verschiedene Modelle
+  unabhängig prüfen und vergleichen Sie die Ergebnisse. Was findet nur eines
+  von beiden?
+- **Stufe 3 · Eigener Skill:** Bauen Sie aus Ihrem Vorgehen einen Skill
+  `akzeptanzkriterien`, der zuerst Rückfragen stellt und dann Kriterien
+  vorschlägt.
+- **Stufe 4 · Bonus:** [Reif für die Freigabe?](04-bonus-freigabe.md)
 
 ## TypeScript-Variante
 

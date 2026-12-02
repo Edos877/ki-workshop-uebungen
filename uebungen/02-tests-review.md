@@ -27,8 +27,8 @@ git diff main...origin/feature/treuebonus
 ```
 
 1. Lassen Sie die KI die Änderung reviewen, zum Beispiel mit `/review` in
-   Claude Code oder im Copilot-Chat. Oder mit diesem Auftrag, gut zum
-   Einsprechen: *„Prüf die Änderungen im Branch Treuebonus gegen unsere
+   Claude Code oder im Copilot-Chat. Oder mit diesem Auftrag:
+   *„Prüf die Änderungen im Branch Treuebonus gegen unsere
    Checkliste im Ordner material. Nenn zu jedem Befund Datei und Zeile.
    Ändere nichts.“*
 2. Bewerten Sie jeden Hinweis: **richtig**, **falsch** oder **unbelegt**?
