@@ -1,6 +1,6 @@
 # Übung 1 · Refactoring mit KI führen
 
-**Zeit:** 35 Minuten (25 arbeiten, 10 auswerten)
+**Zeit:** 30 Minuten (20 arbeiten, 10 auswerten)
 
 ## So arbeiten Sie
 
@@ -45,13 +45,16 @@ Alternativ in TypeScript: `ts/src/pricing.ts`, Funktion `calc`.
 - Hat sie versucht, Tests zu ändern?
 - Wie groß waren die einzelnen Schritte?
 
-## Für Schnelle
+## Früher fertig?
 
-Schon nach zehn Minuten fertig? Dann gehen Sie direkt zur Stufe Profi.
+Sind alle Tests grün und das Ziel erreicht, meldet sich die KI mit „Glückwunsch,
+alles grün!“ und nennt Ihnen die nächste Stufe. Machen Sie dann hier weiter:
 
-**Plus:** Ergänzen Sie in `CLAUDE.md` (oder `.github/copilot-instructions.md`) eine fehlende Projektregel, zum Beispiel eine Namenskonvention oder eine Regel zur Fehlerbehandlung. Führen Sie denselben Auftrag erneut aus und vergleichen Sie das Ergebnis.
+**Stufe 2 · Projektregel ergänzen:** Ergänzen Sie in `CLAUDE.md` (oder `.github/copilot-instructions.md`) eine fehlende Projektregel, zum Beispiel eine Namenskonvention oder eine Regel zur Fehlerbehandlung. Führen Sie denselben Auftrag erneut aus und vergleichen Sie das Ergebnis.
 
-**Profi:** Starten Sie neu und lassen Sie die KI vor dem Plan zuerst
-Rückfragen stellen: *„Stell mir alle Fragen, die du für ein sicheres
+**Stufe 3 · Erst Rückfragen:** Starten Sie neu und lassen Sie die KI vor dem
+Plan zuerst Rückfragen stellen: *„Stell mir alle Fragen, die du für ein sicheres
 Refactoring brauchst. Fang erst danach an.“* Welche Annahmen hätte sie
 sonst stillschweigend getroffen?
+
+**Stufe 4 · Bonus:** [Reif für die Freigabe?](04-bonus-freigabe.md)

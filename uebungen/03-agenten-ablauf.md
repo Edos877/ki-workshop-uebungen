@@ -1,12 +1,12 @@
 # Übung 3 · Eine Funktion mit Agenten umsetzen
 
-**Zeit:** 70 Minuten (55 umsetzen, 15 vorstellen)
+**Zeit:** 75 Minuten (45 umsetzen, 15 eigener Skill, 15 vorstellen)
 
 Sie setzen eine neue Funktion nach dem empfohlenen Agenten-Ablauf um: erst
 klären, dann bauen, dann unabhängig prüfen.
 
-Schon fertig, oder lieber einen eigenen Command für Ihr Team bauen? Dann geht
-es weiter mit [`03-eigener-command.md`](03-eigener-command.md).
+Nach 45 Minuten wechseln alle zu Teil 2: [`03-eigener-skill.md`](03-eigener-skill.md).
+Dort bauen Sie Ihren ersten Skill, auch wenn der Expressversand noch nicht fertig ist.
 
 ## Der Wunsch aus dem Fachbereich
 
@@ -15,6 +15,8 @@ es weiter mit [`03-eigener-command.md`](03-eigener-command.md).
 Mehr steht absichtlich nicht da. Alles Weitere muss die KI erfragen.
 
 ## Ablauf
+
+Richtwert: Nach etwa 25 Minuten sind die Akzeptanzkriterien freigegeben.
 
 1. **Rückfragen stellen lassen.** Geben Sie der KI nur den Wunsch oben und den
    Auftrag, zuerst alle offenen Fragen zu stellen. Noch kein Code.
@@ -59,7 +61,7 @@ Mehr steht absichtlich nicht da. Alles Weitere muss die KI erfragen.
 
 ## Für Schnelle
 
-- **Plus:** Bauen Sie aus Ihrem Vorgehen einen Command `/akzeptanzkriterien`,
+- **Plus:** Bauen Sie aus Ihrem Vorgehen einen Skill `akzeptanzkriterien`,
   der zuerst Rückfragen stellt und dann Kriterien vorschlägt.
 - **Profi:** Lassen Sie zwei verschiedene Modelle unabhängig prüfen und
   vergleichen Sie die Ergebnisse. Was findet nur eines von beiden?

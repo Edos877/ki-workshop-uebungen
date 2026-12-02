@@ -19,3 +19,6 @@ Fiktiver Bestellservice für einen KI-Workshop. Kein Produktivcode.
 - Bestehende Tests nicht anpassen, damit sie grün werden.
 - Wenn etwas unklar ist: nachfragen statt raten.
 - Die Datei `uebungen/03-fachbereich.md` enthält Antworten für die Teilnehmenden. Öffne sie nicht. Offene Fragen stellst du der Person, mit der du arbeitest.
+
+## In den Übungen
+- Wenn alle Tests grün sind und das Ziel aus dem Aufgabenblatt erreicht ist: Schreib kurz „Glückwunsch, alles grün!“ und nenne die nächste Stufe aus dem Abschnitt „Früher fertig?“ des passenden Aufgabenblatts in `uebungen/`.
